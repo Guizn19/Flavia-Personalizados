@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Flávia Personalizados</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      background: linear-gradient(135deg, #fbc2eb, #f9c5d1, #cdb4db);
+      color: #333;
+    }
+
+    header {
+      text-align: center;
+      padding: 50px 20px;
+    }
+
+    header img {
+      width: 180px;
+      height: auto;
+      margin-bottom: 20px;
+      filter: drop-shadow(0 10px 20px rgba(0,0,0,0.25));
+    }
+
+    header h1 {
+      font-size: 2.8rem;
+      color: #c0266b;
+      font-weight: 700;
+    }
+
+    header p {
+      margin-top: 12px;
+      font-size: 1.1rem;
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .cards {
+      max-width: 1100px;
+      margin: 40px auto;
+      padding: 0 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.85);
+      border-radius: 24px;
+      padding: 30px 25px;
+      text-align: center;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+    }
+
+    .card span {
+      font-size: 2.5rem;
+    }
+
+    .card h2 {
+      margin-top: 15px;
+      font-size: 1.3rem;
+      color: #7a1f4c;
+    }
+
+    .card p {
+      margin-top: 10px;
+      font-size: 0.95rem;
+    }
+
+    .cta {
+      margin: 70px 20px 40px;
+      text-align: center;
+    }
+
+    .cta h2 {
+      font-size: 2.2rem;
+      margin-bottom: 20px;
+    }
+
+    .cta a {
+      display: inline-block;
+      background: #db2777;
+      color: white;
+      text-decoration: none;
+      padding: 16px 40px;
+      border-radius: 30px;
+      font-size: 1.1rem;
+      box-shadow: 0 10px 25px rgba(219,39,119,0.4);
+      transition: background 0.3s ease, transform 0.3s ease;
+    }
+
+    .cta a:hover {
+      background: #be185d;
+      transform: scale(1.05);
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 0.85rem;
+      opacity: 0.85;
+    }
+  
+
+    .galeria {
+      max-width: 1100px;
+      margin: 60px auto;
+      padding: 0 20px;
+      text-align: center;
+    }
+
+    .galeria h2 {
+      font-size: 2.3rem;
+      margin-bottom: 25px;
+      color: #7a1f4c;
+    }
+
+    .tabs {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 30px;
+    }
+
+    .tab {
+      padding: 10px 22px;
+      border: none;
+      border-radius: 20px;
+      background: #f3c4d8;
+      cursor: pointer;
+      font-weight: 500;
+    }
+
+    .tab.active {
+      background: #db2777;
+      color: #fff;
+    }
+
+    .tab-content {
+      display: none;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+    }
+
+    .tab-content.active {
+      display: grid;
+    }
+
+    .tab-content img {
+      width: 100%;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+      transition: transform 0.3s ease;
+    }
+
+    .tab-content img:hover {
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- TOPO -->
+  <header>
+    <img src="logo.png" alt="Flávia Personalizados">
+    <h1>Flávia Personalizados</h1>
+    <p>Transformando ideias em presentes únicos, feitos com carinho 💖</p>
+  </header>
+
+  <!-- DESTAQUES -->
+  <section class="cards">
+    <div class="card">
+      <span>✨</span>
+      <h2>Personalização Total</h2>
+      <p>Cada produto é criado do jeitinho que você imagina.</p>
+    </div>
+
+    <div class="card">
+      <span>🎁</span>
+      <h2>Presentes Criativos</h2>
+      <p>Perfeitos para datas especiais e momentos inesquecíveis.</p>
+    </div>
+
+    <div class="card">
+      <span>💖</span>
+      <h2>Feito com Amor</h2>
+      <p>Cada detalhe pensado com cuidado e dedicação.</p>
+    </div>
+  </section>
+
+  <!-- GALERIA -->
+  <section class="galeria">
+    <h2>Datas Especiais</h2>
+
+    <div class="tabs">
+      <button class="tab active" onclick="openTab('ano-novo')">Ano Novo</button>
+      <button class="tab" onclick="openTab('pais')">Dia dos Pais</button>
+      <button class="tab" onclick="openTab('namorados')">Namorados</button>
+      <button class="tab" onclick="openTab('natal')">Natal</button>
+    </div>
+
+    <div id="ano-novo" class="tab-content active">
+      <img src="ano-novo-1.jpg">
+      <img src="ano-novo-2.webp">
+      <img src="ano-novo-3.jpg">
+    </div>
+
+    <div id="pais" class="tab-content">
+      <img src="pais-1.webp">
+      <img src="pais-2.webp">
+      <img src="pais-3.webp">
+    </div>
+
+    <div id="namorados" class="tab-content">
+      <img src="namorados-1.jpg">
+      <img src="namorados-2.jpg">
+      <img src="namorados-3.webp">
+    </div>
+
+    <div id="natal" class="tab-content">
+      <img src="natal-1.jpg">
+      <img src="natal-2.webp">
+      <img src="natal-3.jpg">
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta">
+    <h2>Peça já o seu personalizado ✨</h2>
+    <a href="https://wa.me/5564996273489?text=Olá%21%20Encontrei%20a%20Flávia%20Personalizados%20pelo%20site%20e%20gostaria%20de%20saber%20mais%20sobre%20os%20personalizados." target="_blank">Entrar em Contato</a>
+  </section>
+
+  <!-- RODAPÉ -->
+  <footer>
+    © <span id="ano-atual"></span> Flávia Personalizados • Todos os direitos reservados
+  </footer>
+
+  <script>
+    document.getElementById('ano-atual').textContent = new Date().getFullYear();
+  
+
+    function openTab(tabId) {
+      document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+      document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+      event.target.classList.add('active');
+      document.getElementById(tabId).classList.add('active');
+    }
+  </script>
+
+</body>
+</html>
